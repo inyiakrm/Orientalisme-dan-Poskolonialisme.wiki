@@ -1,5 +1,4 @@
-
-##Berdasarkan poin-poin "Konsep Orientalisme Edward Said dan Hubungannya dengan Studi Poskolonial."
+#Berdasarkan poin-poin "Konsep Orientalisme Edward Said dan Hubungannya dengan Studi Poskolonial."
 
 Pernahkah kita memperhatikan bagaimana film-film Hollywood sering menggambarkan Asia atau Timur Tengah? Atau bagaimana buku-buku dan media Barat seringkali mendeskripsikan "budaya Timur" dengan stereotip tertentu? Fenomena ini erat kaitannya dengan apa yang disebut Edward Said sebagai "orientalisme" - sebuah konsep yang mengubah cara kita memahami hubungan antara Barat dan Timur.
 
