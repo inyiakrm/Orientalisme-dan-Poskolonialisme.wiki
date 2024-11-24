@@ -42,3 +42,4 @@ Proses dekonstruksi epistemologis ini tentu menghadapi berbagai tantangan. Ada r
 Namun, sebagai generasi muda Indonesia, kita memiliki kesempatan unik untuk terlibat dalam proses ini. Kita bisa mulai dengan membangun jaringan peneliti kritis yang fokus pada pengembangan metodologi alternatif. Platform publikasi alternatif juga bisa dikembangkan untuk memberi ruang bagi perspektif-perspektif yang selama ini terpinggirkan. Yang tak kalah penting adalah membangun kolaborasi dengan komunitas dan praktisi lokal untuk menghasilkan pengetahuan yang lebih relevan dengan konteks Indonesia.
 
 Pada akhirnya, dekonstruksi epistemologis bukan sekadar proyek akademik, melainkan bagian dari upaya lebih besar untuk membebaskan cara berpikir kita dari warisan kolonial. Ini adalah langkah penting menuju produksi pengetahuan yang lebih demokratis dan berkeadilan, dimana berbagai perspektif dan sistem pengetahuan bisa berdialog secara setara.
+
