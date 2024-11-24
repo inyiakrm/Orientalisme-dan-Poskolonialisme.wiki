@@ -16,3 +16,4 @@ Sebagai generasi muda, kita perlu mengembangkan cara berpikir yang lebih kritis 
 Dialog menjadi kunci penting dalam proses ini. Kita perlu mendiskusikan berbagai perspektif dengan teman-teman dan menjadi jembatan antara pengetahuan modern dan tradisional. Sebagai generasi muda Indonesia, kita punya tanggung jawab untuk membangun cara berpikir yang lebih seimbang dan kontekstual dengan realitas kita sendiri.
 
 Perlu kita ingat bahwa tidak ada pengetahuan yang benar-benar "netral" atau "universal". Setiap pengetahuan lahir dari konteks dan kepentingan tertentu. Tugas kita adalah memahami konteks tersebut dan mengambil yang terbaik untuk membangun masa depan Indonesia yang lebih baik. Dengan memahami dan menerapkan prinsip-prinsip dekonstruksi epistemologis ini, kita bisa mulai membangun pemahaman yang lebih kritis dan seimbang tentang dunia di sekitar kita.
+
