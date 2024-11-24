@@ -1,4 +1,4 @@
-
+Membongkar epistemologi Kolonial
 Pernahkah kamu bertanya-tanya mengapa kita sering menganggap pengetahuan dari Barat lebih "benar" atau lebih "ilmiah" dibandingkan pengetahuan lokal? Atau mengapa buku-buku sejarah kita seringkali dimulai dari kedatangan bangsa Eropa? Ini semua berkaitan dengan apa yang disebut para akademisi sebagai "bias kolonial" dalam cara kita berpikir dan memahami dunia.
 
 Mari kita pecah istilah yang terdengar rumit ini. "Dekonstruksi" artinya membongkar atau mengurai, sedangkan "epistemologis" berkaitan dengan bagaimana kita memperoleh dan memvalidasi pengetahuan. Jadi, dekonstruksi epistemologis adalah proses membongkar cara-cara kita memandang dan menilai pengetahuan yang selama ini kita anggap "benar" tanpa kita sadari.
