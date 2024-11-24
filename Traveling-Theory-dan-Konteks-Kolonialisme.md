@@ -1,8 +1,6 @@
-# Traveling Theory dan Konteks Kolonialisme
+# Poin-poin Diskusi Sebelumnya
 
-## Poin-poin Diskusi Sebelumnya
-
-# Pendahuluan
+## Pendahuluan
 
 Pertemuan antara Orientalisme dan studi poskolonial menghadirkan kerangka kompleks untuk memahami bagaimana perspektif Barat telah membentuk dan terus mempengaruhi pemahaman kita tentang "Timur." Analisis ini mensintesiskan konsep-konsep kunci dari diskusi sebelumnya dan dokumen yang disediakan untuk mengeksplorasi sifat multifaset epistemologi kolonial dan implikasinya di masa kini.
 
