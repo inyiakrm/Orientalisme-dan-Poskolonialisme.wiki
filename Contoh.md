@@ -1,9 +1,6 @@
-# Analisis Lanjutan: Traveling Theory dan Konteks Kolonialisme
+# Traveling Theory dan Konteks Kolonialisme
 
-## Sintesis atas 5 diskusi awal
-
-# Analisis Kritis Orientalisme dan Studi Poskolonial: Sebuah Sintesis
-## Berdasarkan Analisis Dokumen dan Diskusi Sebelumnya
+## Poin-poin Diskusi Sebelumnya
 
 # Pendahuluan
 
